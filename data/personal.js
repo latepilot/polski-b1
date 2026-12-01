@@ -186,6 +186,8 @@ let PERS_VOCAB = [
   {id: 190, pl: 'wbrew + celownik (wbrew logice — wbrew przepisom — wbrew moim oczekiwaniom)', ru: 'вопреки + дат. п. (вопреки логике — вопреки правилам — вопреки моим ожиданиям)'},
   {id: 191, pl: 'obojętnie (obojętnie, co wybierzesz — obojętnie kiedy przyjdziesz — odpowiedział obojętnie)', ru: 'всё равно / неважно / безразлично (всё равно, что ты выберешь — неважно, когда придёшь — ответил равнодушно)'},
   {id: 192, pl: 'oboje (oboje pracujemy — oboje rodzice — oboje jesteśmy zmęczeni)', ru: 'оба (о мужчине и женщине) (мы оба работаем — оба родителя — мы оба устали)'},
+  {id: 193, pl: 'Zakładam, że… (Zakładam, że się zgadzasz — Zakładam, że pociąg się spóźni — Zakładam, że już o tym wiesz)', ru: 'Полагаю, что… / Исхожу из того, что… (Полагаю, что ты согласен — Полагаю, что поезд опоздает — Полагаю, что ты уже об этом знаешь)'},
+  {id: 194, pl: 'przecież (Przecież ci mówiłem — Przecież to proste — Przyjdź, przecież obiecałeś)', ru: 'ведь / же (Я же тебе говорил — Это же просто — Приходи, ты ведь обещал)'},
 ];
 function nextPersId() {
   var maxId = 0;
